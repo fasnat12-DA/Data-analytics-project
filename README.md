@@ -75,13 +75,13 @@ Four dashboard pages are included in this project:
 ![Overview](overview.png)
 
 ### 2. Student Academic Performance
-![Academic Performance](Academicperformance.png)
+![Academic Performance](academic_performance.png)
 
 ### 3. Student Engagement
 ![Student Engagement](student_engagement.png)
 
 ### 4. Student Dropout Risk Drivers
-![Risk Drivers](riskdrivers.png)
+![Risk Drivers](risk_drivers.png)
 
 ## 📌 Conclusion
 
