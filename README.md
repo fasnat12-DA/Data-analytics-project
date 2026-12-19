@@ -71,6 +71,18 @@ Four dashboard pages are included in this project:
 3. Student Engagement
 4. Student Dropout Risk Drivers
 
+### 1. Student Dropout Risk Analysis
+![Overview](overview.png)
+
+### 2. Student Academic Performance
+![Academic Performance](Academic performance.png)
+
+### 3. Student Engagement
+![Student Engagement](student_engagement.png)
+
+### 4. Student Dropout Risk Drivers
+![Risk Drivers](risk drivers.png)
+
 ## 📌 Conclusion
 
 This project demonstrates how Power BI can be used to analyze student data, explore dropout patterns, and identify factors associated with student dropout risk.
