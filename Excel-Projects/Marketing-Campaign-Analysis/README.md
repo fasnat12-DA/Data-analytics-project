@@ -37,9 +37,9 @@ This project focuses on analyzing marketing campaign performance using Microsoft
 
 ## Dashboard Preview
 ### Overview Dashboard
-![Overview Dashboard](OverviewDashboard.png)
+![Overview Dashboard](overviewDashboard.png)
 
-###Pivot Analysis
+## Pivot Table Analysis
 ![Pivot Table](pivot.png)
 
 ## Key Insights
