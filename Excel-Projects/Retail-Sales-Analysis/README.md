@@ -12,12 +12,12 @@ The analysis is based on 60,000 retail transactions.
 - Explore customer and transaction patterns.
 - Identify sales trends.
 
-## Tools & Technologies
+## Tools Used
 - Microsoft Excel
 - Pivot Tables
 - Excel Formulas
+- Charts & Data Visualization
 - Data Cleaning
-- Data Visualization
 
 ## Workbook Contents
 - Retail Sales Dataset
@@ -43,14 +43,6 @@ The analysis is based on 60,000 retail transactions.
 
 ### Customer Analysis Pivot Table
 ![Customer Pivot Table](customer.png)
-
-
-## Tools Used
-- Microsoft Excel
-- Pivot Tables
-- Excel Formulas
-- Charts & Data Visualization
-- Data Cleaning
 
 ## Key Insights
 - Total Revenue: $7.59M generated from 60,000 transactions.
