@@ -1,5 +1,5 @@
 # Student Dropout Risk Analysis | Power BI
-
+[View Power BI Project](Power-BI-Projects/)
 ## 📌 Project Overview
 
 Student Dropout Risk Analysis is an interactive Power BI project developed to analyze student dropout patterns and identify factors associated with student dropout risk.
