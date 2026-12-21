@@ -33,6 +33,17 @@ The analysis is based on 60,000 retail transactions.
 ![Product Analysis](product.png)
 ### Customer and Transaction Analysis
 ![Customer and Transaction Analysis](customer&transaction.png)
+## Pivot Table Analysis
+
+### Sales Analysis Pivot Table
+![Sales Pivot Table](year.png)
+
+### Product Analysis Pivot Table
+![Product Pivot Table](catagory.png)
+
+### Customer Analysis Pivot Table
+![Customer Pivot Table](customer.png)
+
 
 
 ## Conclusion
