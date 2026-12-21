@@ -28,7 +28,15 @@ This project focuses on analyzing marketing campaign performance using Microsoft
 - Charts & Data Visualization
 - Data Analysis
 
-## Workbook Content
+## Workbook Contents
+- Retail Sales Dataset
+- Pivot Table Analysis
+- Overview Dashboard
+- Product Analysis
+- Customer and Transaction Analysis
+
+## Dashboard Preview
+###
 
 
 ## Key Insights
