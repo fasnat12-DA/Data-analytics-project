@@ -45,6 +45,19 @@ The analysis is based on 60,000 retail transactions.
 ![Customer Pivot Table](customer.png)
 
 
+## Tools Used
+- Microsoft Excel
+- Pivot Tables
+- Excel Formulas
+- Charts & Data Visualization
+- Data Cleaning
+
+## Key Insights
+- Total Revenue: $7.59M generated from 60,000 transactions.
+- Annual Performance: Revenue remained stable at approximately $1.9M per year.
+- Top Category: Computers & Accessories contributed the highest revenue (12.7%).
+- Sales Channel: Online sales accounted for 50.4% of total revenue.
+- Discount Analysis: Average order value was nearly the same for discounted and non-discounted transactions.
 
 ## Conclusion
-This project helped develop practical skills in retail data analysis, data summarization, and dashboard creation using Microsoft Excel.
+This project helped develop practical skills in retail data analysis, data summarization, and interactive dashboard creation using Microsoft Excel. It also provided hands-on experience in analyzing sales performance and identifying key business insights.
