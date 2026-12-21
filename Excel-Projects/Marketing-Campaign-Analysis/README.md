@@ -36,8 +36,11 @@ This project focuses on analyzing marketing campaign performance using Microsoft
 - Customer and Transaction Analysis
 
 ## Dashboard Preview
-###
+### Overview Dashboard
+![Overview Dashboard](OverviewDashboard.png)
 
+###Pivot Analysis
+![Pivot Table](pivot.png)
 
 ## Key Insights
 
