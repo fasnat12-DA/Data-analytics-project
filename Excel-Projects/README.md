@@ -27,8 +27,11 @@ The analysis is based on 60,000 retail transactions.
 - Customer and Transaction Analysis
 
 ## Dashboard Preview
+### Overview Dashboard
 ![Overview Dashboard](salesOverview.png)
+### Product Analysis
 ![Product Analysis](product.png)
+### Customer and Transaction Analysis
 ![Customer and Transaction Analysis](customer&transaction.png)
 
 
